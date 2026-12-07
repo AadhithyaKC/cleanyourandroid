@@ -1,0 +1,5 @@
+﻿*backup_*/
+*pre_*.txt
+*initial_*.txt
+*state_*.txt
+*.log
